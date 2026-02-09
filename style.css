@@ -12,6 +12,8 @@
   --gray: #64748b;
   --light: #f1f5f9;
   --white: #ffffff;
+  --transition: 0.3s ease;
+  --radius: 10px;
 }
 
 body {
